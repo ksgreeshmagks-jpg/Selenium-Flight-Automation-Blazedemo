@@ -1,0 +1,19 @@
+# Maven target folder
+/target/
+
+# TestNG Reports
+/test-output/
+
+# IntelliJ files
+/.idea/
+*.iml
+
+# Logs
+*.log
+
+# Screenshots
+/screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db

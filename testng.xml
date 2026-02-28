@@ -1,0 +1,11 @@
+
+<suite name="BlazeDemo Suite">
+
+    <test name="All Tests">
+        <classes>
+            <class name="tests.FlightBookingTest"/>
+            <class name="tests.NegativeTest"/>
+        </classes>
+    </test>
+
+</suite>
